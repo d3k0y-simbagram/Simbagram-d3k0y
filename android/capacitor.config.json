@@ -1,0 +1,13 @@
+{
+  "appId": "io.simbagram.app",
+  "appName": "Simbagram",
+  "webDir": "www",
+  "server": {
+    "url": "https://simbagram.de2.netrun.io",
+    "cleartext": false,
+    "allowNavigation": [
+      "simbagram.de2.netrun.io"
+    ]
+  },
+  "backgroundColor": "#0e1621"
+}

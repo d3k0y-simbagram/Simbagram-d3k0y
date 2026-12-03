@@ -1,0 +1,24 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0e1621;color:#e8eef5;line-height:1.5}
+a{color:inherit}.muted{color:#7f93a6;text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto;padding:18px 20px}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:20px;text-decoration:none}
+.top nav a{margin-left:20px;text-decoration:none;color:#9fb2c6}.top nav a:hover{color:#fff}
+.hero{text-align:center;padding:60px 20px 40px;background:radial-gradient(circle at 50% 0,#1d3350 0,transparent 60%)}
+.logo{border-radius:28px;box-shadow:0 12px 40px #0008}
+h1{font-size:clamp(38px,8vw,64px);margin:18px 0 8px}
+.lead{max-width:560px;margin:0 auto 28px;color:#a9bbcd;font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;padding:15px 26px;border-radius:14px;background:#1d2a38;border:1px solid #2b3b4e;text-decoration:none;font-weight:700;font-size:17px;transition:.15s}
+.btn:hover{transform:translateY(-2px);border-color:#3a8ee6}
+.btn.primary{background:#3a8ee6;border-color:#3a8ee6;color:#fff}
+.hint{color:#7f93a6;min-height:22px;margin-top:16px}
+.features,.install{max-width:1080px;margin:0 auto;padding:30px 20px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:#17212b;border:1px solid #233143;border-radius:18px;padding:22px}
+.card b{display:block;font-size:19px;margin-bottom:6px}.card span{color:#a9bbcd}
+.install h2{text-align:center;font-size:32px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card h3{margin-top:0}.card ol{padding-left:20px;margin:0;color:#c3d1de}.card li{margin:8px 0}
+code{background:#0006;padding:2px 6px;border-radius:6px}
+footer{text-align:center;color:#7f93a6;padding:40px 20px}
