@@ -33,7 +33,7 @@ jobs:
         working-directory: android
         run: |
           npm install
-          npx cap add android
+          (npx cap add android || true)
           sed -i 's#</manifest>#    <uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
           mkdir -p assets && cp icon.png assets/icon-only.png && cp icon.png assets/icon-foreground.png
           npx capacitor-assets generate --android --iconBackgroundColor '#e9922a' --iconBackgroundColorDark '#e9922a' || true
